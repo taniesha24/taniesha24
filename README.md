@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there! 👋
 
-<!--
-**taniesha24/taniesha24** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a BS CSE student at Nirma University.
 
-Here are some ideas to get you started:
+## About Me
+- 🎓 Currently pursuing Computer Science
+- 💻 Learning programming and software development
+- 📚 Interested in improving my coding skills
+- 🌍 Planning to continue my education abroad
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Currently Learning
+- Git and GitHub
+- Programming fundamentals
+- Problem solving
+
+## My Goals
+- Build meaningful projects
+- Improve my programming skills
+- Explore different areas of Computer Science
